@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add `Ecto.Adapters.ClickHouse.API.external_table/1` and `Ecto.Queryable` for `Ch.ExternalTable` so Ecto queries can bind ClickHouse external tables directly in query parameters.
 - Fix structure dumps starting with ClickHouse 26.8, where `X-ClickHouse-Format` takes precedence over `SELECT ... FORMAT` output clauses https://github.com/plausible/ecto_ch/pull/312
 
 ## 0.11.1 (2026-08-17)
